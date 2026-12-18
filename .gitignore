@@ -1,0 +1,4 @@
+.claude-plugin/types/
+# Claude's working notes stay local (they hold this PC's paths)
+CLAUDE.md
+claude/
